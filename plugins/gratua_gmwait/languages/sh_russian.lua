@@ -1,0 +1,21 @@
+LANGUAGE = {
+	gmwaitTitle = "АНТРАКТ · ВЕДУЩИЙ ГОТОВИТ СЦЕНУ",
+	gmwaitPrep = "ПОДГОТОВКА",
+	gmwaitFactionIdx = "ФРАКЦИЯ · %s / %s",
+	gmwaitDossier = "ДОСЬЕ ФРАКЦИИ",
+	gmwaitOpenCodex = "ОТКРЫТЬ В КОДЕКСЕ",
+	gmwaitCodexTitle = "КОДЕКС",
+	gmwaitCodexEmpty = "ДОСЬЕ НЕ СИНХРОНИЗИРОВАНО",
+	gmwaitUnlocked = "РАЗБЛОКИРОВАНО · %s / %s",
+	gmwaitClickClose = "КЛИК ВНЕ ОКНА — ЗАКРЫТЬ",
+	gmwaitAdminHide = "] · СКРЫТЬ ЭКРАН",
+	gmwaitHidden = "Экран антракта скрыт. Нажмите ], чтобы вернуть его.",
+	gmwaitShown = "Экран антракта возвращён.",
+	gmwaitStarted = "Вы подняли экран антракта (%s).",
+	gmwaitStopped = "Вы убрали экран антракта.",
+	gmwaitInactive = "Экран антракта не поднят.",
+	gmwaitBadFaction = "Экрана антракта «%s» не существует. Доступные: %s",
+	gmwaitFactionList = "Экраны антракта: %s",
+	gmwaitStatusUp = "Антракт «%s» поднят — смотрят: %s, скрыли: %s.",
+	gmwaitStatusDown = "Экран антракта не поднят."
+}

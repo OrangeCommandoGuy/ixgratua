@@ -1,0 +1,29 @@
+local stencilHook = "StencilMasks"
+
+STENCIL_WEAPON = 68
+
+timer.Simple(0, function()
+	hook.Add("PreDrawViewModel", stencilHook, function(vm, ply, weapon, flags)
+		flags = flags or STUDIO_RENDER
+		local isDepthPass = ( bit.band( flags, STUDIO_SSAODEPTHTEXTURE ) != 0 or bit.band( flags, STUDIO_SHADOWDEPTHTEXTURE ) != 0 )
+		if ( isDepthPass ) then return end
+
+		render.SetStencilEnable( true )
+
+		render.SetStencilWriteMask(0xFF)
+		render.SetStencilTestMask(0xFF)
+		render.SetStencilReferenceValue(STENCIL_WEAPON)
+
+		render.SetStencilCompareFunction(STENCIL_ALWAYS)
+		render.SetStencilPassOperation(IsValid(MW_CUSTOMIZEMENU) and STENCIL_KEEP or STENCIL_REPLACE)
+		render.SetStencilFailOperation(STENCIL_KEEP)
+		render.SetStencilZFailOperation(STENCIL_KEEP)
+	end)
+
+	hook.Add("PostDrawPlayerHands", stencilHook, function(hands, vm, ply, weapon, flags)
+		flags = flags or STUDIO_RENDER
+		local isDepthPass = ( bit.band( flags, STUDIO_SSAODEPTHTEXTURE ) != 0 or bit.band( flags, STUDIO_SHADOWDEPTHTEXTURE ) != 0 )
+		if ( isDepthPass ) then return end
+	 	render.SetStencilEnable( false )
+	end)
+end)

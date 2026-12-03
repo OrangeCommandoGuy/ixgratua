@@ -1,0 +1,52 @@
+LANGUAGE = {
+	cmdNbSpawn = "Spawn a squad of gratua nextbots at your aim point.",
+	cmdNbSetFaction = "Set the faction of the gratua nextbot you are looking at.",
+	cmdNbClear = "Remove all gratua nextbots.",
+	cmdNbDirector = "Start or replace a director that keeps a faction topped up near you.",
+	cmdNbDirectorStop = "Stop the nextbot director.",
+	cmdNbIdleSpotSave = "Save all placed gratua idle-spots for this map.",
+	cmdNbIdleSpotTag = "Set the tag of the idle-spot you are looking at, such as seat, bar or post.",
+	cmdNbIdleSpotClear = "Remove all gratua idle-spots and clear the saved file for this map.",
+	cmdNbPatrolClear = "Delete all saved gratua patrol routes for this map.",
+	cmdNbZoneAdd = "Add a sphere spawn zone at your aim point.",
+	cmdNbZoneList = "List all gratua nextbot spawn zones on this map.",
+	cmdNbZoneRemove = "Remove a gratua nextbot spawn zone by id.",
+	cmdNbZoneClear = "Remove all gratua nextbot spawn zones for this map.",
+	cmdNbZoneSet = "Set one field on a spawn zone: cap, spawnPerCycle, activationPad, emptyGrace, policy, guardRadius or waveRespawnAt.",
+
+	nbUnknownClass = "Unknown gratua nextbot class: %s.",
+	nbNoNavmesh = "No navmesh is loaded, so the bots will not path.",
+	nbSpawned = "Spawned %d %s [%s].",
+	nbNotLookingAtBot = "You are not looking at a nextbot.",
+	nbFactionSet = "%s is now faction [%s].",
+	nbCleared = "Removed %d nextbot(s).",
+	nbDirectorStarted = "Director: %s [%s] cap %d near you.",
+	nbDirectorStopped = "Director stopped.",
+
+	nbIdleSpotsSaved = "Saved %d idle-spot(s) for %s.",
+	nbNotLookingAtIdleSpot = "You are not looking at an idle-spot.",
+	nbIdleSpotTagSet = "Idle-spot tag set to '%s'.",
+	nbIdleSpotsRemoved = "Removed %d idle-spot(s).",
+	nbPatrolCleared = "Cleared %d patrol route(s) for %s.",
+
+	nbZoneExists = "A zone with id '%s' already exists.",
+	nbZoneAdded = "Zone '%s' added: %s [%s] r%d cap %d.",
+	nbZoneNone = "No zones defined for %s.",
+	nbZoneUnknown = "No zone with id '%s'.",
+	nbZoneRemoved = "Zone '%s' removed.",
+	nbZonesCleared = "Cleared %d zone(s) for %s.",
+	nbZoneUnknownField = "Unknown zone field '%s'. Settable: %s.",
+	nbZoneBadPolicy = "Unknown zone policy '%s'. Available: %s.",
+	nbZoneFieldSet = "Zone '%s': %s is now %s.",
+	nbZoneListLine = "%s: %s [%s] cap %d live %d%s",
+	nbZoneListActive = " (active)",
+
+	nbScavengerCategory = "[GC] Scavengers",
+	nbScavengerMixed = "Scavenger - Random Loadout",
+	nbScavengerBryar = "Scavenger - Bryar",
+	nbScavengerPistol = "Scavenger - Pistol",
+	nbScavengerMarksman = "Scavenger - Marksman",
+	nbScavengerCarbine = "Scavenger - E-5 Carbine"
+}
+
+ix.lang.AddTable("english", LANGUAGE)

@@ -1,0 +1,21 @@
+LANGUAGE = {
+	gmwaitTitle = "INTERMISSION · GM STAGING THE SCENE",
+	gmwaitPrep = "PREPARATION",
+	gmwaitFactionIdx = "FACTION · %s / %s",
+	gmwaitDossier = "FACTION DOSSIER",
+	gmwaitOpenCodex = "OPEN IN CODEX",
+	gmwaitCodexTitle = "CODEX",
+	gmwaitCodexEmpty = "NO DOSSIER SYNCED",
+	gmwaitUnlocked = "UNLOCKED · %s / %s",
+	gmwaitClickClose = "CLICK OUTSIDE TO CLOSE",
+	gmwaitAdminHide = "] · HIDE OVERLAY",
+	gmwaitHidden = "Intermission overlay hidden. Press ] to bring it back.",
+	gmwaitShown = "Intermission overlay restored.",
+	gmwaitStarted = "You raised the intermission screen (%s).",
+	gmwaitStopped = "You dropped the intermission screen.",
+	gmwaitInactive = "The intermission screen is not up.",
+	gmwaitBadFaction = "There is no intermission screen called '%s'. Try one of: %s",
+	gmwaitFactionList = "Intermission screens: %s",
+	gmwaitStatusUp = "Intermission '%s' is up — %s watching, %s hidden it.",
+	gmwaitStatusDown = "No intermission screen is up."
+}

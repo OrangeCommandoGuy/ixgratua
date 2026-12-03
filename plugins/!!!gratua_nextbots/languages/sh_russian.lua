@@ -1,0 +1,52 @@
+LANGUAGE = {
+	cmdNbSpawn = "Создать отряд некстботов Gra'tua в точке прицеливания.",
+	cmdNbSetFaction = "Задать фракцию некстбота, на которого вы смотрите.",
+	cmdNbClear = "Удалить всех некстботов Gra'tua.",
+	cmdNbDirector = "Запустить или заменить директора, поддерживающего численность фракции рядом с вами.",
+	cmdNbDirectorStop = "Остановить директора некстботов.",
+	cmdNbIdleSpotSave = "Сохранить все расставленные точки отдыха для этой карты.",
+	cmdNbIdleSpotTag = "Задать метку точки отдыха, на которую вы смотрите: например, сиденье, бар или пост.",
+	cmdNbIdleSpotClear = "Удалить все точки отдыха и очистить сохранённый файл для этой карты.",
+	cmdNbPatrolClear = "Удалить все сохранённые маршруты патрулирования для этой карты.",
+	cmdNbZoneAdd = "Добавить сферическую зону спавна в точке прицеливания.",
+	cmdNbZoneList = "Показать все зоны спавна некстботов на этой карте.",
+	cmdNbZoneRemove = "Удалить зону спавна некстботов по идентификатору.",
+	cmdNbZoneClear = "Удалить все зоны спавна некстботов на этой карте.",
+	cmdNbZoneSet = "Задать одно поле зоны спавна: cap, spawnPerCycle, activationPad, emptyGrace, policy, guardRadius или waveRespawnAt.",
+
+	nbUnknownClass = "Неизвестный класс некстбота: %s.",
+	nbNoNavmesh = "Навигационная сетка не загружена, боты не смогут строить маршрут.",
+	nbSpawned = "Создано %d %s [%s].",
+	nbNotLookingAtBot = "Вы не смотрите на некстбота.",
+	nbFactionSet = "%s теперь во фракции [%s].",
+	nbCleared = "Удалено некстботов: %d.",
+	nbDirectorStarted = "Директор: %s [%s], предел %d рядом с вами.",
+	nbDirectorStopped = "Директор остановлен.",
+
+	nbIdleSpotsSaved = "Сохранено точек отдыха: %d для карты %s.",
+	nbNotLookingAtIdleSpot = "Вы не смотрите на точку отдыха.",
+	nbIdleSpotTagSet = "Метка точки отдыха: '%s'.",
+	nbIdleSpotsRemoved = "Удалено точек отдыха: %d.",
+	nbPatrolCleared = "Удалено маршрутов патрулирования: %d для карты %s.",
+
+	nbZoneExists = "Зона с идентификатором '%s' уже существует.",
+	nbZoneAdded = "Зона '%s' добавлена: %s [%s] r%d предел %d.",
+	nbZoneNone = "Для карты %s зоны не заданы.",
+	nbZoneUnknown = "Зоны с идентификатором '%s' нет.",
+	nbZoneRemoved = "Зона '%s' удалена.",
+	nbZonesCleared = "Удалено зон: %d для карты %s.",
+	nbZoneUnknownField = "Неизвестное поле зоны '%s'. Доступные: %s.",
+	nbZoneBadPolicy = "Неизвестная политика зоны '%s'. Доступные: %s.",
+	nbZoneFieldSet = "Зона '%s': %s теперь %s.",
+	nbZoneListLine = "%s: %s [%s] предел %d живых %d%s",
+	nbZoneListActive = " (активна)",
+
+	nbScavengerCategory = "[GC] Мародёры",
+	nbScavengerMixed = "Мародёр — случайное оружие",
+	nbScavengerBryar = "Мародёр — Брайар",
+	nbScavengerPistol = "Мародёр — пистолет",
+	nbScavengerMarksman = "Мародёр — стрелок",
+	nbScavengerCarbine = "Мародёр — карабин E-5"
+}
+
+ix.lang.AddTable("russian", LANGUAGE)

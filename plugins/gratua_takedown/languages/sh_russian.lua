@@ -1,0 +1,3 @@
+LANGUAGE = {
+	takedownPressS = "НАЖМИТЕ: %s"
+}

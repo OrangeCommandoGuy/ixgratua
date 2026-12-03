@@ -1,0 +1,5 @@
+ITEM.name = "Bryar Pistol"
+ITEM.description = "A veteran sidearm, rebuilt more times than it has owners."
+ITEM.model = "models/weapons/star_wars_battlefront/mrc_pistol.mdl"
+ITEM.class = "gc_bryar"
+ITEM.weaponCategory = "sidearm"

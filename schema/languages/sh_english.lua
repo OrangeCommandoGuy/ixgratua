@@ -1,0 +1,27 @@
+LANGUAGE = {
+	serverWelcome = "Welcome to the server, %s!",
+
+	cmdCharSearch = "Search the player you are looking at. Will request permission to do so if they are not tied yet.",
+	searchWaitThird = "Please wait 15 seconds before sending a third request!",
+	searchRequestSent = "Search request sent.",
+	unstuckTitle = "Use if stuck or killed by a prop. TPs back to spawn and resets HP. Do not abuse.",
+	unstuckPrompt = "     To proceed, please solve the following mathematical problem: %s = ?     ",
+	gcGenHeight = "%s cm",
+	gcGenAge = "%s years old",
+	gcGenEyes = "%s eyes",
+	gcGenHair = "%s hair",
+	cmdDossier = "Open the full dossier for the character you are looking at.",
+	gcDossierEmpty = "This character has no description on record.",
+	gcClose = "CLOSE",
+	cmdBotAdd = "Spawn a bot with generated genetics and a long description, for testing tooltips.",
+	botAdded = "Bot spawned. Look at it to see the tooltip, or use /dossier to read its description.",
+	botAddFull = "The server is full.",
+	gcWorldTipDown = "DOWN",
+	gcMetreSuffix = "M",
+	gcAMemberOfTheNow = "A member of the now-withered order, an adept of the light side of the Force who once served the Jedi Order and wields the Force. — «Jedi do not fight for peace. That is a slogan, and as vague as any slogan. Jedi fight for civilisation, because only civilisation creates peace. We fight for justice because justice is the cornerstone of civilisation: an unjust civilisation is built on sand. It will not survive the storm.»",
+	gcHkDroid = "HK Droid",
+	gcJedi = "Jedi",
+	gcMandalorian = "Mandalorian",
+	gcTheChildrenOfMandaloreAre = "The «Children of Mandalore» are a warlike, mostly nomadic people made up of sentient beings of any species or gender, bound by a shared culture. After the ancient Taung race settled on a single Outer Rim planet, it took a second name, «Mandalorians», after its leader Mandalore, whose name in turn was given to the planet and to the title of every leader since.",
+	gcUnlikeEarlierUnitsOfThe = "Unlike earlier units of the HK series, the HK-55 model was designed to be a loyal bodyguard rather than an assassin droid. Although the HK-55 was programmed with etiquette protocols fitting Imperial culture, it still had a few quirks in its personality matrix, including an obsession with the term «meatbag» inherited from the HK-47 model. Despite its friendly disposition, it was a mistake to consider the HK-55 a less capable killer than its predecessors."
+}

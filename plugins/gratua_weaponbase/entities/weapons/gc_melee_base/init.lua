@@ -1,0 +1,15 @@
+AddCSLuaFile("cl_init.lua")
+AddCSLuaFile("shared.lua")
+
+AddCSLuaFile("anim.lua")
+AddCSLuaFile("stamina.lua")
+AddCSLuaFile("moveset.lua")
+AddCSLuaFile("statemachine.lua")
+AddCSLuaFile("guard.lua")
+AddCSLuaFile("hit.lua")
+AddCSLuaFile("crits.lua")
+AddCSLuaFile("commit.lua")
+AddCSLuaFile("slam.lua")
+AddCSLuaFile("feedback.lua")
+
+include("shared.lua")

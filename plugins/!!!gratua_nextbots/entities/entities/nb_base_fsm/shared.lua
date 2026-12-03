@@ -1,0 +1,5 @@
+ENT.Base = "nb_base"
+ENT.Type = "nextbot"
+ENT.PrintName = "NB FSM Base"
+ENT.Author = "Naast"
+ENT.Purpose = "Yeah."

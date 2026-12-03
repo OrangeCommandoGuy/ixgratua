@@ -1,0 +1,9 @@
+ENT.Base = "ix_gc_3d2d_base"
+ENT.Type = "anim"
+ENT.PrintName = "RT Screen Test"
+ENT.Author = "Naast"
+ENT.Category = "[Gra'tua Cuun] 3D2D"
+ENT.Spawnable = true
+ENT.AdminOnly = true
+ENT.model = "models/kingpommes/starwars/misc/palp_panel1.mdl"
+ENT.startingShot = 1

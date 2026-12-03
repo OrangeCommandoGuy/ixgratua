@@ -1,0 +1,5 @@
+ENT.Base = "nb_core"
+ENT.Type = "nextbot"
+ENT.PrintName = "NB Combat Base"
+ENT.Author = "Naast & Legaz"
+ENT.Purpose = "Perception + utility-scored combat, layered on nb_core."

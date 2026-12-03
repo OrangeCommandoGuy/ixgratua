@@ -1,0 +1,5 @@
+ITEM.name = "Malorian"
+ITEM.description = "Custom heavy pistol with a temper."
+ITEM.model = "models/weapons/star_wars_battlefront/msm_blaster_dd6.mdl"
+ITEM.class = "gc_malorian"
+ITEM.weaponCategory = "sidearm"
