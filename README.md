@@ -3,7 +3,7 @@
 
 After a while messing with this project I've came to a conclusion that I just can't move it further anymore. Originally designed to be a story-driven linear experience, it really never launched a real game session and took a long way to develop it's visual style and general vibe. now you can scrap it for good!!!!
 
-Helix repo: ...
+Helix repo: https://github.com/OrangeCommandoGuy/helix
 Workshop collection: https://steamcommunity.com/sharedfiles/filedetails/?id=2838448046
 
 Some important things:
